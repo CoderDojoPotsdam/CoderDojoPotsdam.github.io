@@ -6,7 +6,7 @@ subtitle:
 
 ![Erwachsene und Kinder arbeiten gemeinsam an Laptops während eines Workshops bei CoderDojo Potsdam](/assets/img/Build_a_Makerspace_for_Young_People.jpg)
 
-> ### Nächstes Dojo: offenes Dojo am 09.01.2026 14:00 - 17:00 H-E.51/52
+> ### Nächstes Dojo: offenes Dojo am 09.01.2027 14:00 - 17:00 H-E.51/52
 {: .center }
 
 Ein Dojo ist ein freier, von Freiwilligen geleiteter, Community-basierter Computerclub für junge Menschen. Wenn du im Alter von 5 bis 17 Jahren bist, komme uns gerne besuchen und lerne Programmieren, bastele an deinen Hardware-Projekten oder baue eine Website, eine App oder ein Spiel. Dojos sind ein Ort, an dem du Technologie in einer informellen, kreativen, sicheren und sozialen Umgebung erkunden kannst.
